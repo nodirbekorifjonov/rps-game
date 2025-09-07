@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Rock paper scissors</h1>
+        <img src="./assets/arrow.svg" alt="" width="40" />
+
+        <abbr title="Choose a hand to start the game!" class="question">
+          <i class="fa-regular fa-circle-question"></i>
+        </abbr>
+      </div>
+      <div class="game">
+        <div class="choices">
+          <h3>Choose your hand:</h3>
+          <button id="rock" class="choice">
+            <img src="./assets/rock.svg" alt="" width="100" /> Rock
+          </button>
+          <button id="paper" class="choice">
+            <img src="./assets/paper.svg" alt="" width="100" /> Paper
+          </button>
+          <button id="scissors" class="choice">
+            <img src="./assets/scissors.svg" alt="" width="100" /> Scissors
+          </button>
+        </div>
+        <div class="results">
+          <div id="user-choice">
+            <p>Your choice:</p>
+            <img
+              id="user-choice-img"
+              src="./assets/user-first.svg"
+              alt=""
+              width="300"
+            />
+          </div>
+          <hr />
+          <div id="computer-choice">
+            <p>Computer's choice:</p>
+            <img
+              id="computer-choice-img"
+              src="./assets/computer-first.svg"
+              alt=""
+              width="300"
+            />
+          </div>
+          <!-- <h2 id="winner">Make your move!</h2> -->
+          <button class="start-game">Start game</button>
+        </div>
+        <!-- <div class="scoreboard">
+            <h3>Scoreboard</h3>
+            <p id="user-score">Your score: 0</p>
+            <p id="computer-score">Computer's score: 0</p>
+        </div> -->
+      </div>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>
